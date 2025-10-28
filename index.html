@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Algoritimos</title>
+</head>
+<body>
+    <nav>
+        <a href="./algoritimo2.html" target="_blank" class="espaco-nav">A2</a>
+        <a href="./algoritimo3.html" target="_blank" class="espaco-nav">A3</a>
+        <a href="./algoritimo4.html" target="_blank" class="espaco-nav">A4</a>
+        <a href="./algoritimo5.html" target="_blank" class="espaco-nav">A5</a>
+    </nav>
+
+    <h2>Calculadora de 15%</h2>
+    <button onclick="clique()">TESTE AGORA</button>
+    <script>
+        function clique() {
+        //Mensagem de entrada
+        window.alert("Bom dia caro cliente, venha ver o desconto de 15% do seu produto!!!");
+
+        //Parte que pede o valor
+        let valor = Number (prompt("Por favor, digite o valor do produto: "));
+
+        //Parte que faz a conta
+        let conta = valor * 0.15;
+        let desconto = valor - conta;
+
+        //Mensagem final com o valor
+        window.alert(`O valor que antes era de R$${valor} agora é de R$${desconto} com 15% de desconto`);
+        }
+    </script>
+</body>
+</html>

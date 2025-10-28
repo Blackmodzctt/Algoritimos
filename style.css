@@ -1,0 +1,36 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: olivedrab;
+    font-family: Arial, Helvetica, sans-serif;  
+}
+
+h2 {
+    margin-top: 20.3%;
+    text-align: center;
+}
+.espaco-nav {
+    margin-left: 1.2%;
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    margin-top: 2%;
+}
+
+.espaco-nav:hover {
+    color: rgb(50, 65, 97);
+}
+
+button {
+    margin-left: 44%;
+    border-radius: 11px;
+    border: black solid 2px;
+    width: 11%;
+    background-color: green;
+}

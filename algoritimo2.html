@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Média</title>
+</head>
+<body>
+
+    <h2>Calculadora de Média</h2>
+    <button onclick="clique()">TESTE AGORA</button>
+
+    <script>
+        function clique() {
+       window.alert("Boa tarde, seja bem vindo a calculadora de média, por favor, digite 5 notas.");
+
+        let nota = Number (prompt("Digite a primeira notas aqui: "));
+        let nota2 = Number (prompt("Digite a segunda aqui: "));
+        let nota3 = Number (prompt("Digite a terceira aqui: "));
+        let nota4 = Number (prompt("Digite a quarta aqui: "));
+        let nota5 = Number (prompt("Digite a quinta aqui: "));
+
+        let calculo = nota + nota2 + nota3 + nota4 + nota5;
+        let resultado = calculo / 5;
+
+        window.alert(`Sua média foi de ${resultado}`);
+    }
+    </script>
+</body>
+</html>
